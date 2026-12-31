@@ -187,93 +187,91 @@
     </div>
   </section>
 
-  <section class="section method" aria-labelledby="method-title"><h2 id="method-title">Scope and method</h2><p>This is a curated operational review for <span id="scopePeriod"></span>, built from the linked reports. Dashboard rescues are structure-fire incidents only; drowning responses are excluded. Close calls are notable near-misses reported by FirefighterCloseCalls.com, not a complete national census. Florida incidents are prioritized. Mayday scanner items are explicitly marked unverified; USFA statuses remain provisional where applicable. LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 28, 2026, most recent December 13, 2026 (East Lyme, CT), while this dashboard counts 90; the difference is USFA 87 plus the December 13 Miami Valley occupational cancer death not yet USFA-listed plus the December 24 Westminster occupational cancer death not yet USFA-listed plus one open backfill audit item already flagged. Rescue count check: the 126 total still includes the December 15 Portland duplicate; the correct deduplicated total is 125 if that duplicate is removed.</p></section>
+  <section class="section method" aria-labelledby="method-title"><h2 id="method-title">Scope and method</h2><p>This is a curated operational review for <span id="scopePeriod"></span>, built from the linked reports. Dashboard rescues are structure-fire incidents only; drowning responses are excluded. Close calls are notable near-misses reported by FirefighterCloseCalls.com, not a complete national census. Florida incidents are prioritized. Mayday scanner items are explicitly marked unverified; USFA statuses remain provisional where applicable. LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 28, 2026, most recent December 13, 2026 (East Lyme, CT), while this dashboard counts 91; the difference is USFA 87 plus the December 13 Miami Valley occupational cancer death not yet USFA-listed plus the December 24 Westminster occupational cancer death not yet USFA-listed plus the December 30 Tulare County death not yet USFA-listed plus one open backfill audit item already flagged. Rescue count check: the 126 total still includes the December 15 Portland duplicate; the correct deduplicated total is 125 if that duplicate is removed.</p></section>
   <footer><span>Prepared for company training and after-action discussion.</span><span>Verify local SOGs and current NFPA editions before drilling.</span></footer>
 </main>
 
 <script>
 /* DAILY-DRILLS-START — Replace only this object during the morning drill update. */
 const DAILY_DRILLS = {
-  "updatedThrough": "December 30, 2026",
+  "updatedThrough": "December 31, 2026",
   "practical": {
     "duration": "20-45 minutes",
-    "title": "Attic Fire, Florida Style: Pull Ceiling, Vent, and Search a Single-Story Home",
-    "objective": "Crews attack an attic fire in a single-story slab-on-grade Florida home, pulling ceiling and coordinating ventilation while a search crew works below, tied to the City of Miami Fire-Rescue attic fire of December 29, 2026 (fire through the roof, six residents displaced, no injuries) and the Titusville, Florida garage-to-attic fire of December 29, 2026 where a charging lithium-ion battery is suspected.",
-    "nfpa": "NFPA 1001 · NFPA 1500 · NFPA 1700",
+    "title": "Stay Oriented in the Hoard: Low-Visibility Search, Orientation, and Self-Rescue",
+    "objective": "Crews search a cluttered, low-visibility single-story Florida home, stay oriented on a wall and a hoseline, and self-rescue or call a 3 Ws mayday the moment orientation is lost, tied to Boston, Massachusetts, December 30, 2026, where hoarding conditions slowed the search at a four-alarm house fire and a firefighter searching the basement became disoriented, called a mayday, and was reoriented by another firefighter in about 10 seconds.",
+    "nfpa": "NFPA 1001 · NFPA 1500 · NFPA 1407",
     "equipment": [
       "Engine",
       "Charged hoseline",
-      "Pike poles and ceiling hooks",
+      "SCBA with PASS devices",
+      "Clutter props (stacked boxes and furniture)",
       "Thermal imaging camera",
-      "Ground ladder",
-      "Ventilation fan",
       "Radios",
       "Stopwatch"
     ],
     "steps": [
-      "Officer gives a 360 size-up report, confirms all occupants accounted for, assigns attack, search, and ventilation, and states the attic fire plan.",
-      "Attack crew advances to the room below the fire, TIC-checks the ceiling, and pulls ceiling in sections while flowing water up into the attic space.",
-      "Search crew completes a primary search of the single-story home under the protection of the hoseline and reports all clear.",
-      "Ventilation crew coordinates roof or horizontal ventilation timing with the attack crew over the radio; nobody vents before the line is in place.",
-      "Crews check for extension into adjoining rooms and the garage, overhaul the attic edge from below, and watch for a suspected battery device in the garage, which is isolated and not opened or moved.",
-      "Reset, swap roles, repeat, then complete a PAR and a gross decon and gear check."
+      "Officer briefs the Boston incident, the hoarding slowdown, and the rule that lost orientation is a mayday, not a wait-and-see.",
+      "Orientation evolution: a two-person crew enters on a wall, one hand on the wall and one on the hoseline, calling out rooms and turns to the officer.",
+      "Clutter evolution: crew works around stacked props, keeps a clear exit path, and reports when the path narrows or blocks.",
+      "Lost evolution: at a random point the officer removes one firefighter's orientation cue; that firefighter stops, stays low, activates PASS, and transmits a mayday using the 3 Ws (Who you are, What happened / what you need, Where you are).",
+      "Partner evolution: the partner reorients the firefighter by voice, wall, and hoseline, and both exit together; if reorientation fails in 30 seconds, command deploys the RIC.",
+      "Reset, swap roles, repeat, then complete a PAR and a gear check."
     ],
-    "safety": "Full PPE and SCBA, work from below the ceiling rather than committing crews into a fire-weakened attic, watch for ceiling collapse and energized wiring, hard stop on any sagging ceiling or loss of water.",
-    "benchmark": "Water flowing into the attic space inside 4 minutes of arrival, primary search reported all clear inside 6 minutes, ventilation coordinated only after the line is in place, zero uncoordinated ventilation.",
+    "safety": "Full PPE and SCBA, instructors inside the drill area, no live fire, hard stop on any real distress, lost SCBA seal, or a blocked exit path.",
+    "benchmark": "Primary search completed inside the time set by the officer, mayday transmitted within 15 seconds of lost orientation, and zero firefighters exiting alone.",
     "relatedSops": [
-      "SOP 697 - Thermal Imaging Camera (TIC)",
       "SOP 365 - Incident Safety Officer",
-      "SOP 351 - General Department Safety"
+      "SOP 351 - General Department Safety",
+      "SOP 359 - Personal Protective Equipment (PPE)"
     ]
   },
   "tabletop": {
     "duration": "15-20 minutes",
-    "title": "120 Feet to the Door: Blind Elevator Shaft Rescue",
-    "scenario": "Seattle Fire Department (WA), December 29, 2026: two civilians trapped in a freight elevator stalled in a blind shaft near the fifth floor of a downtown high-rise; the closest shaft access was about 120 feet above them on the 16th floor. Firefighters set up on the 16th floor, upgraded to a rope rescue, lowered rescuers, and hoisted both civilians up the shaft individually; roughly two hours, no injuries.",
-    "nfpa": "NFPA 1006 · NFPA 2500 · NFPA 1500",
+    "title": "Driver Down: Cardiac Arrest at the Wheel on a Response",
+    "scenario": "Lansdowne, Pennsylvania, December 28, 2026, a veteran firefighter driving an engine to a reported building fire went into cardiac arrest at the wheel, the engine struck a utility pole and a parked car, no one else was injured, and the four riding firefighters pulled him out, started CPR, and delivered an AED shock; he was discharged home December 30, 2026.",
+    "nfpa": "NFPA 1500 · NFPA 1561 · NFPA 1451",
     "injects": [
       {
         "time": "0-5 min",
-        "text": "First crew confirms the car is stalled in a blind shaft with no landing access; who upgrades the response, who owns the shaft, and what is communicated to the trapped civilians?"
+        "text": "The driver slumps and the apparatus strikes a pole at low speed; who secures the apparatus, who starts CPR and the AED, and what is transmitted in the first minute?"
       },
       {
         "time": "5-10 min",
-        "text": "The only access is 120 feet above on the 16th floor; build the plan: anchors, edge protection, lowering rescuers, medical check, and a backup system before anyone enters the shaft."
+        "text": "CPR is in progress and the original building fire is still pending; how are the patient, the scene, and the pending call handled, and who requests mutual aid for both?"
       },
       {
         "time": "10-15 min",
-        "text": "First civilian is packaged and ready to hoist; decide hoist order, communications checks, and what stops the hoist cold."
+        "text": "The firefighter is transported with a pulse; what notifications, apparatus out-of-service steps, and accident investigation steps start now?"
       },
       {
         "time": "15-20 min",
-        "text": "Both civilians and both rescuers are out with no injuries after about two hours; handle building management, elevator company, documentation, and crew rehab and accountability."
+        "text": "The crew that worked its own driver is offered the next call; what does the officer decide about crew fitness, rehab, and peer support?"
       }
     ],
     "questions": [
       {
         "group": "Firefighters",
         "items": [
-          "What do you confirm about car position, power lockout, and shaft hazards before rigging?",
-          "What is your personal gear and system check before you go over the edge?"
+          "Where is the AED on your apparatus, and can you start compressions in under a minute?",
+          "What do you do first if the driver becomes unresponsive while moving?"
         ]
       },
       {
         "group": "Officers",
         "items": [
-          "Who has authority to upgrade to a technical rescue and request the rescue company and command staff?",
-          "What are your go and no-go criteria, and how do you keep accountability for members inside a vertical shaft?"
+          "Who owns the emergency traffic call, the second incident, family notification, the apparatus investigation, and the crew fitness decision?"
         ]
       }
     ],
     "teachingPoints": [
-      "A blind shaft turns an elevator call into a technical rescue; upgrade early.",
-      "Lock out power and control the shaft before rigging; the building system is a hazard, not a tool.",
-      "Anchors, edge protection, and a backup system come before the first member enters the shaft.",
-      "Slow and accounted for beats fast; a two-hour rescue with no injuries is the win."
+      "The crew is the first rescue: stop and secure the apparatus, start CPR, get the AED on, transmit early.",
+      "One incident becoming two is a command problem: split resources, request help, keep accountability on both.",
+      "A member medical emergency triggers notifications, an investigation, and a real fitness check for the crew."
     ],
     "relatedSops": [
-      "SOP 358 - Rope Safety",
-      "SOP 365 - Incident Safety Officer"
+      "SOP 355 - Apparatus Safety",
+      "SOP 350 - Accident/Injury Investigation",
+      "SOP 351 - General Department Safety"
     ]
   }
 };
@@ -281,6 +279,106 @@ const DAILY_DRILLS = {
 
 /* DRILL-LIBRARY-START — Prepend each morning's two drills to this array, newest first. */
 const DRILL_LIBRARY = [
+{
+  "updatedThrough": "December 31, 2026",
+  "dateSort": "2026-12-31",
+  "date": "December 31, 2026",
+  "type": "Practical",
+  "title": "Stay Oriented in the Hoard: Low-Visibility Search, Orientation, and Self-Rescue",
+  "topic": "Low-visibility search, orientation, and self-rescue",
+  "summary": "Crews search a cluttered, low-visibility single-story Florida home, stay oriented on a wall and a hoseline, and self-rescue or call a 3 Ws mayday the moment orientation is lost, tied to Boston, Massachusetts, December 30, 2026, where hoarding conditions slowed the search at a four-alarm house fire and a firefighter searching the basement became disoriented, called a mayday, and was reoriented by another firefighter in about 10 seconds.",
+  "nfpa": [
+    "NFPA 1001",
+    "NFPA 1500",
+    "NFPA 1407"
+  ],
+  "relatedSops": [
+    "SOP 365 - Incident Safety Officer",
+    "SOP 351 - General Department Safety",
+    "SOP 359 - Personal Protective Equipment (PPE)"
+  ],
+  "details": {
+    "equipment": [
+      "Engine",
+      "Charged hoseline",
+      "SCBA with PASS devices",
+      "Clutter props (stacked boxes and furniture)",
+      "Thermal imaging camera",
+      "Radios",
+      "Stopwatch"
+    ],
+    "evolutions": [
+      "Officer briefs the Boston incident, the hoarding slowdown, and the rule that lost orientation is a mayday, not a wait-and-see.",
+      "Orientation evolution: a two-person crew enters on a wall, one hand on the wall and one on the hoseline, calling out rooms and turns to the officer.",
+      "Clutter evolution: crew works around stacked props, keeps a clear exit path, and reports when the path narrows or blocks.",
+      "Lost evolution: at a random point the officer removes one firefighter's orientation cue; that firefighter stops, stays low, activates PASS, and transmits a mayday using the 3 Ws (Who you are, What happened / what you need, Where you are).",
+      "Partner evolution: the partner reorients the firefighter by voice, wall, and hoseline, and both exit together; if reorientation fails in 30 seconds, command deploys the RIC.",
+      "Reset, swap roles, repeat, then complete a PAR and a gear check."
+    ],
+    "safety": "Full PPE and SCBA, instructors inside the drill area, no live fire, hard stop on any real distress, lost SCBA seal, or a blocked exit path.",
+    "benchmark": "Primary search completed inside the time set by the officer, mayday transmitted within 15 seconds of lost orientation, and zero firefighters exiting alone."
+  }
+},
+{
+  "updatedThrough": "December 31, 2026",
+  "dateSort": "2026-12-31",
+  "date": "December 31, 2026",
+  "type": "Tabletop",
+  "title": "Driver Down: Cardiac Arrest at the Wheel on a Response",
+  "topic": "Driver cardiac arrest and apparatus crash on a response",
+  "summary": "Lansdowne, Pennsylvania, December 28, 2026, a veteran firefighter driving an engine to a reported building fire went into cardiac arrest at the wheel, the engine struck a utility pole and a parked car, no one else was injured, and the four riding firefighters pulled him out, started CPR, and delivered an AED shock; he was discharged home December 30, 2026.",
+  "nfpa": [
+    "NFPA 1500",
+    "NFPA 1561",
+    "NFPA 1451"
+  ],
+  "relatedSops": [
+    "SOP 355 - Apparatus Safety",
+    "SOP 350 - Accident/Injury Investigation",
+    "SOP 351 - General Department Safety"
+  ],
+  "details": {
+    "scenario": "Lansdowne, Pennsylvania, December 28, 2026, a veteran firefighter driving an engine to a reported building fire went into cardiac arrest at the wheel, the engine struck a utility pole and a parked car, no one else was injured, and the four riding firefighters pulled him out, started CPR, and delivered an AED shock; he was discharged home December 30, 2026.",
+    "injects": [
+      {
+        "time": "0-5 min",
+        "text": "The driver slumps and the apparatus strikes a pole at low speed; who secures the apparatus, who starts CPR and the AED, and what is transmitted in the first minute?"
+      },
+      {
+        "time": "5-10 min",
+        "text": "CPR is in progress and the original building fire is still pending; how are the patient, the scene, and the pending call handled, and who requests mutual aid for both?"
+      },
+      {
+        "time": "10-15 min",
+        "text": "The firefighter is transported with a pulse; what notifications, apparatus out-of-service steps, and accident investigation steps start now?"
+      },
+      {
+        "time": "15-20 min",
+        "text": "The crew that worked its own driver is offered the next call; what does the officer decide about crew fitness, rehab, and peer support?"
+      }
+    ],
+    "questions": [
+      {
+        "group": "Firefighters",
+        "items": [
+          "Where is the AED on your apparatus, and can you start compressions in under a minute?",
+          "What do you do first if the driver becomes unresponsive while moving?"
+        ]
+      },
+      {
+        "group": "Officers",
+        "items": [
+          "Who owns the emergency traffic call, the second incident, family notification, the apparatus investigation, and the crew fitness decision?"
+        ]
+      }
+    ],
+    "teachingPoints": [
+      "The crew is the first rescue: stop and secure the apparatus, start CPR, get the AED on, transmit early.",
+      "One incident becoming two is a command problem: split resources, request help, keep accountability on both.",
+      "A member medical emergency triggers notifications, an investigation, and a real fitness check for the crew."
+    ]
+  }
+},
 {
   "updatedThrough": "December 30, 2026",
   "dateSort": "2026-12-30",
@@ -7105,75 +7203,75 @@ const DRILL_LIBRARY = [
 
 /* DAILY-DATA-START — Replace this one object during the morning artifact update. */
 const DASHBOARD_DATA = {
-  "updatedThrough": "December 30, 2026",
+  "updatedThrough": "December 31, 2026",
   "drill": {
     "duration": "20-45 minutes",
-    "title": "Attic Fire, Florida Style: Pull Ceiling, Vent, and Search a Single-Story Home",
-    "intro": "Crews attack an attic fire in a single-story slab-on-grade Florida home, pulling ceiling and coordinating ventilation while a search crew works below, tied to the City of Miami Fire-Rescue attic fire of December 29, 2026 (fire through the roof, six residents displaced, no injuries) and the Titusville, Florida garage-to-attic fire of December 29, 2026 where a charging lithium-ion battery is suspected.",
+    "title": "Stay Oriented in the Hoard: Low-Visibility Search, Orientation, and Self-Rescue",
+    "intro": "Crews search a cluttered, low-visibility single-story Florida home, stay oriented on a wall and a hoseline, and self-rescue or call a 3 Ws mayday the moment orientation is lost, tied to Boston, Massachusetts, December 30, 2026, where hoarding conditions slowed the search at a four-alarm house fire and a firefighter searching the basement became disoriented, called a mayday, and was reoriented by another firefighter in about 10 seconds.",
     "steps": [
-      "Officer gives a 360 size-up report, confirms all occupants accounted for, assigns attack, search, and ventilation, and states the attic fire plan.",
-      "Attack crew advances to the room below the fire, TIC-checks the ceiling, and pulls ceiling in sections while flowing water up into the attic space.",
-      "Search crew completes a primary search of the single-story home under the protection of the hoseline and reports all clear.",
-      "Ventilation crew coordinates roof or horizontal ventilation timing with the attack crew over the radio; nobody vents before the line is in place.",
-      "Crews check for extension into adjoining rooms and the garage, overhaul the attic edge from below, and watch for a suspected battery device in the garage, which is isolated and not opened or moved.",
-      "Reset, swap roles, repeat, then complete a PAR and a gross decon and gear check."
+      "Officer briefs the Boston incident, the hoarding slowdown, and the rule that lost orientation is a mayday, not a wait-and-see.",
+      "Orientation evolution: a two-person crew enters on a wall, one hand on the wall and one on the hoseline, calling out rooms and turns to the officer.",
+      "Clutter evolution: crew works around stacked props, keeps a clear exit path, and reports when the path narrows or blocks.",
+      "Lost evolution: at a random point the officer removes one firefighter's orientation cue; that firefighter stops, stays low, activates PASS, and transmits a mayday using the 3 Ws (Who you are, What happened / what you need, Where you are).",
+      "Partner evolution: the partner reorients the firefighter by voice, wall, and hoseline, and both exit together; if reorientation fails in 30 seconds, command deploys the RIC.",
+      "Reset, swap roles, repeat, then complete a PAR and a gear check."
     ],
-    "safety": "Full PPE and SCBA, work from below the ceiling rather than committing crews into a fire-weakened attic, watch for ceiling collapse and energized wiring, hard stop on any sagging ceiling or loss of water.",
-    "benchmark": "Water flowing into the attic space inside 4 minutes of arrival, primary search reported all clear inside 6 minutes, ventilation coordinated only after the line is in place, zero uncoordinated ventilation.",
-    "nfpa": "NFPA 1001 · NFPA 1500 · NFPA 1700",
+    "safety": "Full PPE and SCBA, instructors inside the drill area, no live fire, hard stop on any real distress, lost SCBA seal, or a blocked exit path.",
+    "benchmark": "Primary search completed inside the time set by the officer, mayday transmitted within 15 seconds of lost orientation, and zero firefighters exiting alone.",
+    "nfpa": "NFPA 1001 · NFPA 1500 · NFPA 1407",
     "relatedSops": [
-      "SOP 697 - Thermal Imaging Camera (TIC)",
       "SOP 365 - Incident Safety Officer",
-      "SOP 351 - General Department Safety"
+      "SOP 351 - General Department Safety",
+      "SOP 359 - Personal Protective Equipment (PPE)"
     ]
   },
   "daily": [
     {
-      "tag": "RESCUE",
-      "department": "Greenville Fire Department (MS)",
-      "date": "December 28, 2026",
-      "outcome": "Firefighters found a trapped elderly civilian within about a minute of arrival and removed the civilian through a window with help from a police officer; the civilian was hospitalized and is expected to be OK, and preliminary findings point to possible arson.",
+      "tag": "LODD",
+      "department": "Tulare County Fire Department (CA)",
+      "date": "December 30, 2026",
+      "outcome": "A fire captain died in the line of duty after sustaining injuries while responding to a residential structure fire, per the department; flagged not yet USFA-listed.",
       "sops": [
-        "SOP 697 - Thermal Imaging Camera (TIC)"
+        "SOP 223 - Firefighter LODD"
       ]
     },
     {
       "tag": "RESCUE",
-      "department": "Milwaukee Fire Department (WI)",
-      "date": "December 29, 2026",
-      "outcome": "Firefighters rescued one civilian by ground ladder from a second-floor window at an apartment fire; the fire was under control in about 30 minutes and nobody was taken to a hospital.",
-      "sops": [
-        "SOP 354 - Ladder/Safety Belts"
-      ]
-    },
-    {
-      "tag": "RESCUE",
-      "department": "Mobile Fire-Rescue Department (AL)",
-      "date": "December 29, 2026",
-      "outcome": "Firefighters searching a house fire found a civilian on a back bedroom floor and carried the civilian out; the civilian was pronounced dead at a hospital, and the cause is under investigation.",
+      "department": "Boston Fire Department (MA)",
+      "date": "December 30, 2026",
+      "outcome": "Firefighters rescued a woman from the first floor of a four-alarm house fire and she was hospitalized; a man trapped in the basement died at the scene, and hoarding conditions prevented a rapid search.",
       "sops": []
     },
     {
       "tag": "RESCUE",
-      "department": "Houston Fire Department (TX)",
+      "department": "Amarillo Fire Department (TX)",
       "date": "December 29, 2026",
-      "outcome": "Firefighters removed three civilians from a second-floor bedroom at a house fire; one was pronounced dead at the scene, one later died at a hospital, and one remains hospitalized; no firefighters were injured.",
+      "outcome": "Firefighters located and removed two occupants during a primary search at a house fire, both transported to hospitals, fire under control shortly after 6:00 AM, no firefighters injured.",
       "sops": []
     },
     {
       "tag": "RESCUE",
-      "department": "Frederick County Fire and Rescue (MD)",
-      "date": "December 27, 2026",
-      "outcome": "Firefighters rescued a trapped child from a house fire in Woodsboro; the child died on December 29, 2026 from injuries sustained in the fire, four other people were injured, and the fire is believed to have started in the living room.",
+      "department": "Denver Fire Department (CO)",
+      "date": "December 30, 2026",
+      "outcome": "Firefighters found one victim inside a one-story home and rescued the victim, who was transported to a hospital with unknown injuries.",
       "sops": []
     },
     {
       "tag": "CRASH",
-      "department": "Indianapolis Fire Department (IN)",
-      "date": "December 29, 2026",
-      "outcome": "A ladder truck responding with lights and sirens to a house fire, third in a line of apparatus, struck an SUV at an intersection; two civilians in the SUV were treated for minor injuries, no firefighters were injured, and the cause is under investigation.",
+      "department": "Lansdowne Fire Company (PA)",
+      "date": "December 28, 2026",
+      "outcome": "A firefighter driving an engine to a reported building fire went into cardiac arrest at the wheel, the engine struck a utility pole and a parked car, no one else was injured, the crew revived the driver with CPR and an AED shock, and he was discharged home December 30.",
       "sops": [
         "SOP 355 - Apparatus Safety"
+      ]
+    },
+    {
+      "tag": "MAYDAY",
+      "department": "Boston Fire Department (MA)",
+      "date": "December 30, 2026",
+      "outcome": "A firefighter searching the basement became disoriented and called a mayday, another firefighter reoriented him and the mayday was cancelled in about 10 seconds, and the firefighter recovered.",
+      "sops": [
+        "SOP 365 - Incident Safety Officer"
       ]
     }
   ]
@@ -7186,6 +7284,81 @@ const SOP_LIBRARY = [{"sop": "100", "title": "Incident Notification - Chief", "l
 /* SOP-LIBRARY-END */
 
 const incidents = [
+  {
+    "category": "lodd",
+    "cause": "incident",
+    "state": "CA",
+    "sort": "2026-12-30",
+    "month": 12,
+    "department": "Tulare County Fire Department (CA)",
+    "date": "December 30, 2026",
+    "outcome": "A fire captain died in the line of duty after sustaining injuries while responding to a residential structure fire, per the department; flagged not yet USFA-listed.",
+    "count": 1,
+    "verification": "verified",
+    "sops": [
+      "SOP 223 - Firefighter LODD"
+    ]
+  },
+  {
+    "category": "rescue",
+    "state": "MA",
+    "sort": "2026-12-30",
+    "month": 12,
+    "department": "Boston Fire Department (MA)",
+    "date": "December 30, 2026",
+    "outcome": "Firefighters rescued a woman from the first floor of a four-alarm house fire and she was hospitalized; a man trapped in the basement died at the scene, and hoarding conditions prevented a rapid search.",
+    "verification": "verified",
+    "sops": []
+  },
+  {
+    "category": "rescue",
+    "state": "CO",
+    "sort": "2026-12-30",
+    "month": 12,
+    "department": "Denver Fire Department (CO)",
+    "date": "December 30, 2026",
+    "outcome": "Firefighters found one victim inside a one-story home and rescued the victim, who was transported to a hospital with unknown injuries.",
+    "verification": "verified",
+    "sops": []
+  },
+  {
+    "category": "mayday",
+    "state": "MA",
+    "sort": "2026-12-30",
+    "month": 12,
+    "department": "Boston Fire Department (MA)",
+    "date": "December 30, 2026",
+    "outcome": "A firefighter searching the basement became disoriented and called a mayday, another firefighter reoriented him and the mayday was cancelled in about 10 seconds, and the firefighter recovered.",
+    "verification": "verified",
+    "sops": [
+      "SOP 365 - Incident Safety Officer"
+    ]
+  },
+  {
+    "category": "rescue",
+    "state": "TX",
+    "sort": "2026-12-29",
+    "month": 12,
+    "department": "Amarillo Fire Department (TX)",
+    "date": "December 29, 2026",
+    "outcome": "Firefighters located and removed two occupants during a primary search at a house fire, both transported to hospitals, fire under control shortly after 6:00 AM, no firefighters injured.",
+    "verification": "verified",
+    "sops": []
+  },
+  {
+    "category": "crash",
+    "severity": "serious",
+    "state": "PA",
+    "sort": "2026-12-28",
+    "month": 12,
+    "department": "Lansdowne Fire Company (PA)",
+    "date": "December 28, 2026",
+    "outcome": "A firefighter driving an engine to a reported building fire went into cardiac arrest at the wheel, the engine struck a utility pole and a parked car, no one else was injured, the crew revived the driver with CPR and an AED shock, and he was discharged home December 30.",
+    "verification": "verified",
+    "sops": [
+      "SOP 355 - Apparatus Safety"
+    ]
+  },
   {
   "category": "lodd",
   "cause": "unknown",
@@ -10566,10 +10739,10 @@ function incidentSopBackfill(incident){
 incidents.forEach(incident=>{incident.sops=Array.isArray(incident.sops)&&incident.sops.length?incident.sops:incidentSopBackfill(incident)});
 
 const YTD_TOTALS = {
-  lodd: { total:90, sub:"33 INCIDENT-RELATED · 46 MEDICAL · 11 CAUSE PENDING · 7 FLORIDA · 83 NATIONAL", note:"LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 28, 2026, most recent December 13, 2026 (East Lyme, CT), while this dashboard counts 90; the difference is USFA 87 plus the December 13 Miami Valley occupational cancer death not yet USFA-listed plus the December 24 Westminster occupational cancer death not yet USFA-listed plus one open backfill audit item already flagged." },
-  crash: { total:86, sub:"13 FATAL · 30 SERIOUS · 37 MINOR · 6 SEVERITY PENDING" },
-  rescue: { total:131, sub:"12 FLORIDA · 119 NATIONAL", note:"Rescue count check: the 126 total still includes the December 15 Portland duplicate; the correct deduplicated total is 125 if that duplicate is removed." },
-  mayday: { total:100, sub:"91 VERIFIED · 6 UNVERIFIED" },
+  lodd: { total:91, sub:"34 INCIDENT-RELATED · 46 MEDICAL · 11 CAUSE PENDING · 7 FLORIDA · 84 NATIONAL", note:"LODD count check: USFA lists 87 firefighter deaths for 2026 as of December 28, 2026, most recent December 13, 2026 (East Lyme, CT), while this dashboard counts 91; the difference is USFA 87 plus the December 13 Miami Valley occupational cancer death not yet USFA-listed plus the December 24 Westminster occupational cancer death not yet USFA-listed plus the December 30 Tulare County death not yet USFA-listed plus one open backfill audit item already flagged." },
+  crash: { total:87, sub:"13 FATAL · 31 SERIOUS · 37 MINOR · 6 SEVERITY PENDING" },
+  rescue: { total:134, sub:"12 FLORIDA · 122 NATIONAL", note:"Rescue count check: the 126 total still includes the December 15 Portland duplicate; the correct deduplicated total is 125 if that duplicate is removed." },
+  mayday: { total:101, sub:"92 VERIFIED · 6 UNVERIFIED" },
   closecall: { total:32, sub:"6 FLORIDA · 26 NATIONAL" }
 };
 
